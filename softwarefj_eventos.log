@@ -1,0 +1,43 @@
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [1065930515] | Samuel David Jimenez Serna | samuel.jimenez@softwarefj.com | Tel: 3001065515 | activo
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [49652542] | Nilva Rosa Campo Pena | nilva.campo@softwarefj.com | Tel: 3104965254 | activo
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [1065444601] | Patricia Serna Campo | patricia.serna@softwarefj.com | Tel: 3214446011 | activo
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [18918068] | Hugo Enrique Serna Arango | hugo.serna@softwarefj.com | Tel: 3001891806 | activo
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [1065801861] | Jean Carlos Arenillas Trigos | jean.arenillas@softwarefj.com | Tel: 3016580186 | activo
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] El campo 'cedula' tiene un valor invalido: '123'
+2026-05-11 01:37:50 [INFO    ] Cliente registrado: Cliente [1065930515] | Carlos Valido | otro@email.com | Tel: 3009999999 | activo
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] Ya existe un cliente con cedula 1065930515
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] El campo 'nombre' tiene un valor invalido: 'Ana123 Garcia'
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] El campo 'email' tiene un valor invalido: 'sindominio@'
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Sala Innovacion
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Sala Ejecutiva
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Portatil Dell XPS
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Proyector Epson
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Asesoria Cloud AWS
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Asesoria IA y Machine Learning
+2026-05-11 01:37:50 [INFO    ] Servicio registrado: Soporte tecnico basico
+2026-05-11 01:37:50 [INFO    ] Reserva creada: RES-0001 | Samuel David Jimenez Serna | Sala Innovacion
+2026-05-11 01:37:50 [INFO    ] Reserva creada: RES-0002 | Nilva Rosa Campo Pena | Portatil Dell XPS
+2026-05-11 01:37:50 [INFO    ] Reserva creada: RES-0003 | Patricia Serna Campo | Asesoria Cloud AWS
+2026-05-11 01:37:50 [INFO    ] Reserva creada: RES-0004 | Hugo Enrique Serna Arango | Soporte tecnico basico
+2026-05-11 01:37:50 [INFO    ] Reserva confirmada: RES-0001
+2026-05-11 01:37:50 [INFO    ] Reserva procesada: RES-0001 | total: $273,600.00
+2026-05-11 01:37:50 [WARNING ] Intento de procesamiento: RES-0001 | estado final: procesada
+2026-05-11 01:37:50 [INFO    ] Reserva confirmada: RES-0002
+2026-05-11 01:37:50 [INFO    ] Reserva procesada: RES-0002 | total: $239,400.00
+2026-05-11 01:37:50 [WARNING ] Intento de procesamiento: RES-0002 | estado final: procesada
+2026-05-11 01:37:50 [INFO    ] Reserva confirmada: RES-0003
+2026-05-11 01:37:50 [INFO    ] Reserva procesada: RES-0003 | total: $230,850.00
+2026-05-11 01:37:50 [WARNING ] Intento de procesamiento: RES-0003 | estado final: procesada
+2026-05-11 01:37:50 [INFO    ] Reserva confirmada: RES-0004
+2026-05-11 01:37:50 [INFO    ] Reserva procesada: RES-0004 | total: $91,200.00
+2026-05-11 01:37:50 [WARNING ] Intento de procesamiento: RES-0004 | estado final: procesada
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] No se puede 'cancelar': la reserva ya fue procesada, no se puede cancelar
+2026-05-11 01:37:50 [WARNING ] Intento de cancelacion en RES-0001 | motivo: prueba de cancelacion invalida
+2026-05-11 01:37:50 [INFO    ] Reserva creada: RES-0005 | Samuel David Jimenez Serna | Sala Innovacion
+2026-05-11 01:37:50 [INFO    ] Reserva confirmada: RES-0005
+2026-05-11 01:37:50 [WARNING ] Intento de cancelacion en RES-0005 | motivo: el cliente cambio de opinion
+2026-05-11 01:37:50 [INFO    ] Reserva cancelada: RES-0005 | motivo: el cliente cambio de opinion
+2026-05-11 01:37:50 [WARNING ] Servicio desactivado: Sala Ejecutiva
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] Reserva invalida: No se pudo crear la reserva porque el servicio no esta disponible
+2026-05-11 01:37:50 [ERROR   ] [SistemaFJ] No existe ningun servicio con codigo: CODIGO_FALSO
+2026-05-11 01:37:50 [INFO    ] Servicio activado: Sala Ejecutiva
